@@ -1,0 +1,11 @@
+# empNo|name|deptCode|active(Y/N)
+A1001|Kim Hana|D001|Y
+A1002|Lee Jisu|D001|N
+A1003|Park Min|D002|Y
+A1003|Park Min (dup)|D999|Y
+|NoEmp|D003|Y
+A1004|Choi Sun| |Y
+A1005|  |D002|Y
+# blank and comment lines are ignored
+
+A1006|Jung Woo|D002|N
